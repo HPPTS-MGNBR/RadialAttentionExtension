@@ -1,6 +1,6 @@
 # RadialAttention Extension for SwarmUI
 
-This extension integrates the [RadialAttention](https://github.com/woct0rdho/ComfyUI-RadialAttn) node from ComfyUI into SwarmUI, providing a user-friendly interface for using Radial Attention.
+This extension integrates the [RadialAttention](https://github.com/woct0rdho/ComfyUI-RadialAttn) custom ComfyUI node made by woct0rdho into SwarmUI, providing a user-friendly interface for using Radial Attention.
 
 **This extension doesn't install anything on its own, it only provides a wrapper to use RadialAttention in Generate tab.**
 
